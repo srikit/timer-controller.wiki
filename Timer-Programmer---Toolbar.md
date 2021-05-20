@@ -12,7 +12,7 @@
 
 6. _Set system time_ - The window which opens with this button is helpful to synchronize the timer module's date and time with the PC date and time. 
 
-7. _Sync / Upload_ - Press this button to program the current timer slot configuration into the timer module.
+7. _Sync / Upload_ - Press this button to program the timer slot configuration into the timer module.
 
 8. _Save to file..._ - Save the current timer slot configuration file to the specified file.
 
