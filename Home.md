@@ -1,1 +1,4 @@
-Welcome to the timer-controller wiki!
+- [Main toolbar](Timer-Programmer-toolbar)
+- [RTC configuration](RTC-configuration)
+- [Timer configuration](Timer-configuration)
+- [Timer modes](Timer-modes)
