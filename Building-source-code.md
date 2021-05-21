@@ -1,0 +1,3 @@
+The _Timer Programmer_ is written using [_Lazarus_](https://www.lazarus-ide.org) and [_FPC_](https://www.freepascal.org) compiler system. The initial development is conducted on a 64-bit _Linux_ environment.
+
+To compile the source code, use [_Lazarus_](https://www.lazarus-ide.org) 2.0.8 with [_FPC_](https://www.freepascal.org) 3.0.4 or a newer version. Before compilation, install the [LazSerial](https://github.com/zbyna/LazSerial) component into the Lazarus IDE.
