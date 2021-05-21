@@ -6,6 +6,6 @@ From the _Timer Programmer_, the user can add, modify or delete timers. To add a
 
 The timer consists of 3 main components as _Start Date / Time_, _End Date / Time_, and _Channel_. 
 
-Both _Start-time_ and _End-time_ designate the date and time to activate and deactivate the timer. 
+Both _Start Date / Time_ and _End Date / Time_ designate the date and time to activate and deactivate the timer. 
 
 The _Channel_ is the port ID which controls by the timer. If the RTC date/time matches with the _Start Date / Time_ of the timer, it activates the specified port ID. Likewise, if RTC reaches to _End Date / Time_ of the timer,  it deactivates the specified port ID. The number of Port IDs is dependent on the hardware capability of the attached clock module.
