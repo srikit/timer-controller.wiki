@@ -1,4 +1,4 @@
-In the programmable clock module, "_timer_" is the logical component with preconfigured start and end times. The timer configuration consists of one or many timer components. Every timer in the timer configuration got activate or deactivate base on the date and time of the RTC. 
+In the programmable clock module, "_timer_" (or "_alarm_") is the logical component with preconfigured start and end times. The timer configuration consists of one or many timer components. Every timer in the timer configuration got activate or deactivate base on the date and time of the RTC. 
 
 From the _Timer Programmer_, the user can add, modify or delete timers. To add a new timer, press the [_Add new timer_](Timer-Programmer-toolbar) button in the [toolbar](Timer-Programmer-toolbar). The maximum timer count depends on the attached clock module. Generally, all clock modules can support more than 25 timers within a single configuration profile. 
 
